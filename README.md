@@ -13,7 +13,7 @@ Live site: [niftystudio.pages.dev](https://niftystudio.pages.dev/)
 | [Nifty Studio Portfolio](https://niftystudio.pages.dev/) | Astro, Tailwind, GSAP 3.15, Lenis, Cloudflare Pages |
 | [Branding Systems](https://niftystudio.pages.dev/branding/) | Vector-traced logos, extracted palettes, typography specs |
 | [Websites & Local SEO](https://niftystudio.pages.dev/websites/) | Flagship sites, LocalBusiness/Service/FAQPage schema |
-| [Ridgeview Remodeling Demo](https://igorcsis.github.io/ridgeview-remodeling-demo/) | San Diego home remodeling brand and site demo |
+| [Ridgeview Remodeling Demo](https://ridgeview-demo.pages.dev/) | San Diego home remodeling brand and site demo |
 | [Instant Lead Response](https://igorcsis.github.io/instant-lead-response/) | Lead intake and instant response workflow demo |
 | [Lead Follow-Up](https://igorcsis.github.io/lead-followup/) | Automated follow-up pipeline demo |
 | [Prompt Library](https://igorcsis.github.io/prompt-library/) | Structured engineering prompt catalog |
