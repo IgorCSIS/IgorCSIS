@@ -1,52 +1,54 @@
-[![Igor Lima / Nifty Studio. Brand Systems, Flagship Websites, and Business Automation. San Diego.](assets/banner.svg)](https://niftystudio.pages.dev/)
+# Igor Lima / Nifty Studio
 
-Igor Lima, Computer Science and Applied AI student in San Diego.
+I build brands, websites and automation for local businesses that want more calls.
 
-Building brand systems, high-craft websites, and Python workflow automation for local businesses through Nifty Studio.
+**[Live site: niftystudio.pages.dev](https://niftystudio.pages.dev/)** · [Get a fixed quote](https://niftystudio.pages.dev/#contact)
 
-Live site: [niftystudio.pages.dev](https://niftystudio.pages.dev/)
+[![Nifty Studio by Igor Lima: brand systems, websites and business automation in San Diego](assets/banner.svg)](https://niftystudio.pages.dev/)
 
-## Live Flagship & Demos
+I am Igor Lima, a Computer Science and Applied AI student in San Diego.
 
-| Project | Focus |
+## Websites
+
+| Site | What it does |
 | --- | --- |
-| [Nifty Studio Portfolio](https://niftystudio.pages.dev/) | Astro, Tailwind, TypeScript, Cloudflare Pages |
-| [Branding Systems](https://niftystudio.pages.dev/branding/) | Vector-traced logos, extracted palettes, typography specs |
-| [Websites & Local SEO](https://niftystudio.pages.dev/websites/) | Flagship sites, LocalBusiness/Service/FAQPage schema |
-| [Ridgeview Remodeling Demo](https://ridgeview-demo.pages.dev/) | Fictional San Diego remodeling brand, with a 3D daylight home and a cost estimator |
+| [Nifty Studio](https://niftystudio.pages.dev/) | Brand systems, websites and business automation |
 | [Nifty Trades](https://niftytrades.pages.dev/) | Four working tools for contractors on one page |
 | [The Lab](https://niftylabs.pages.dev/) | Four working experiments on one page |
-| [Instant Lead Response](https://igorcsis.github.io/instant-lead-response/) | Lead intake and instant response workflow demo |
-| [Review Ask](https://igorcsis.github.io/review-ask/) | After-job Google review request demo for trades |
-| [Lead Follow-Up](https://igorcsis.github.io/lead-followup/) | Text and email drafts from a lead CSV, in the browser |
-| [Prompt Library](https://igorcsis.github.io/prompt-library/) | Structured engineering prompt catalog |
-| [Nifty Studio Starter Kit](https://github.com/IgorCSIS/nifty-studio-starter) | Reusable Astro, Tailwind, GSAP, and Lenis client template |
+| [Ridgeview Remodeling](https://ridgeview-demo.pages.dev/) | Fictional remodeling brand with a 3D home and cost estimator |
+| [NiftyVid](https://nifty-vid.pages.dev/) | Turns a still image into a short video |
 
-## Core Stack
+## Tools
 
-Python, TypeScript, Astro, Tailwind CSS, GSAP, Lenis, Cloudflare Pages, SQL, GitHub, Web3Forms.
-
-## Work With Me
-
-Brand systems, flagship websites, and workflow automation for local businesses.
-
-| Custom work, from scratch | Range |
+| Tool | What it does |
 | --- | --- |
-| Brand + Vector Logo Kit | $800 to $1,400 |
-| Interactive Flagship Site | $1,800 to $3,200 |
-| Local SEO + AI Search Setup | $800 to $1,500 |
-| Brand + Flagship Site | $2,400 to $4,200 |
-| Full Local Authority: brand, website, and local SEO | $3,000 to $5,400 |
-| Custom automation build | $2,500 to $6,000 |
+| [Instant Lead Response](https://nifty-lead-response.pages.dev/) | Replies to missed calls and web inquiries |
+| [Lead Follow-up](https://nifty-lead-followup.pages.dev/) | Drafts follow-up texts and emails |
+| [Review Ask](https://nifty-review-ask.pages.dev/) | Asks customers for reviews after a job |
+| [Job Cost Odd-One-Out](https://nifty-job-cost.pages.dev/) | Finds unusual costs across closed jobs |
+| [Scripture RAG](https://nifty-scripture-rag.pages.dev/) | Answers questions from your texts, with citations |
+| [NiftyStats](https://niftystats.pages.dev/) | Analyzes spreadsheets in your browser |
+| [PolicyGuard](https://nifty-policyguard.pages.dev/) | Classifies security logs and explains each decision |
+| [Prompt Library](https://nifty-prompt-library.pages.dev/) | Reusable prompts and worked examples |
 
-| Ready-made, set scope | Price |
+[Brand design](https://niftystudio.pages.dev/branding/) · [Website design](https://niftystudio.pages.dev/websites/) · [Starter Kit](https://github.com/IgorCSIS/nifty-studio-starter)
+
+## What I work with
+
+Python, TypeScript, Astro, Tailwind CSS, SQL, Cloudflare Pages and GitHub.
+
+## Work with me
+
+[Nifty Studio](https://niftystudio.pages.dev/#packages) offers custom brand and website packages, from Brand + Vector Logo Kit to Full Local Authority. Custom work gets a fixed quote in writing before it starts.
+
+| Price | Amount |
 | --- | --- |
 | Instant Lead Response, installed | $1,250 one time |
 | Review Ask, installed | $750 one time |
 | Both tools together | $1,800 one time |
 | Automation audit | $750, credited toward the first build |
 
-| Monthly plans, optional | Price |
+| Monthly plan, optional | Price |
 | --- | --- |
 | Care: monitoring, fixes and up to 30 minutes of small edits | $149/mo |
 | Growth: up to 2 hours of work a month | $349/mo |
@@ -54,8 +56,4 @@ Brand systems, flagship websites, and workflow automation for local businesses.
 
 Plans are month to month. Unused time does not roll over, and bigger jobs get their own quote.
 
-Custom work gets a fixed quote in writing before it starts.
-
-Live site: [niftystudio.pages.dev](https://niftystudio.pages.dev/)
-
-[Start a project](https://niftystudio.pages.dev/#contact) · [niftystudiodesigns@gmail.com](mailto:niftystudiodesigns@gmail.com)
+[Get a fixed quote](https://niftystudio.pages.dev/#contact) or email [niftystudiodesigns@gmail.com](mailto:niftystudiodesigns@gmail.com).
