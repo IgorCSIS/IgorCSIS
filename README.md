@@ -16,7 +16,7 @@ I am Igor Lima, a Computer Science and Applied AI student in San Diego.
 | [Nifty Trades](https://niftytrades.pages.dev/) | Four working tools for contractors on one page |
 | [The Lab](https://niftylabs.pages.dev/) | Four working experiments on one page |
 | [Ridgeview Remodeling](https://ridgeview-demo.pages.dev/) | Fictional remodeling brand with a 3D home and cost estimator |
-| [NiftyVid](https://nifty-vid.pages.dev/) | Turns a still image into a short video |
+| [NiftyVid](https://niftyvid.pages.dev/) | Turns a still image into a short video |
 
 ## Tools
 
