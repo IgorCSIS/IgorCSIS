@@ -42,7 +42,7 @@ These five are fictional brands, made to show what a site for that trade can do.
     <td width="50%" valign="top"><a href="https://nifty-job-cost.pages.dev/"><img src="assets/readme/jobs.webp" alt="Job Cost Odd-One-Out"></a><br><b><a href="https://nifty-job-cost.pages.dev/">Job Cost Odd-One-Out</a></b><br>Finds the job whose costs stand out</td>
   </tr>
   <tr>
-    <td width="50%" valign="top"><a href="https://nifty-scripture-rag.pages.dev/"><img src="assets/readme/rag.webp" alt="Scripture RAG"></a><br><b><a href="https://nifty-scripture-rag.pages.dev/">Scripture RAG</a></b><br>Answers from your texts, with citations</td>
+    <td width="50%" valign="top"><a href="https://nifty-scripture-rag.pages.dev/"><img src="assets/readme/rag.webp" alt="Ask the Book"></a><br><b><a href="https://nifty-scripture-rag.pages.dev/">Ask the Book</a></b><br>Answers from your texts, with citations</td>
     <td width="50%" valign="top"><a href="https://niftystats.pages.dev/"><img src="assets/readme/stats.webp" alt="Stats Lane"></a><br><b><a href="https://niftystats.pages.dev/">Stats Lane</a></b><br>Explains a spreadsheet in plain words</td>
   </tr>
   <tr>
